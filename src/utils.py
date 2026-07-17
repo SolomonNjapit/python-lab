@@ -11,3 +11,6 @@ def is_even(n):
 def celsius_to_fahrenheit(c):
     """Convert a Celsius temperature to Fahrenheit."""
     return (c * 9 / 5) + 32
+def greet(name):
+    """Return a personalized greeting string."""
+    return f"Hello, {name}! Welcome to the Python Lab."
